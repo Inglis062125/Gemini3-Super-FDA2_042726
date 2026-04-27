@@ -1,0 +1,6 @@
+{
+  "name": "Remix: MedReg-AI Reviewer-V6-042726",
+  "description": "An agentic AI platform for medical device regulatory review, transforming 510(k) summaries into structured reports with Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
